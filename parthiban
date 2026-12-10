@@ -1,0 +1,23 @@
+.github/workflows/notification.yml
+
+name: Parthiban Change Notification
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Show Change Details
+        run: |
+          echo "Hello Parthiban!"
+          echo "Repository: $GITHUB_REPOSITORY"
+          echo "Changed by: $GITHUB_ACTOR"
+          echo "Branch: $GITHUB_REF_NAME"
+          echo "Commit ID: $GITHUB_SHA"
+          echo "Workflow started successfully!"
