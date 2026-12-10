@@ -1,6 +1,4 @@
-.github/workflows/notification.yml
-
-name: Parthiban Change Notification
+name: Parthiban Change Notifications
 
 on:
   push:
